@@ -3,6 +3,7 @@ kind: ServingTemplate
 
 metadata:
   name: grant-risk-server
+
   annotations:
     scenarios.ai.sap.com/name: "Grant Risk Classification"
     scenarios.ai.sap.com/description: "Grant Risk Prediction using XGBoost"
@@ -11,7 +12,7 @@ metadata:
 
   labels:
     scenarios.ai.sap.com/id: "grant-risk"
-    ai.sap.com/version: "1.0"
+    ai.sap.com/version: "1.1"
 
 spec:
   template:
@@ -35,19 +36,20 @@ spec:
         maxReplicas: 2
 
         containers:
-        - name: grant-risk
+          - name: kserve-container
 
-          image: docker.io/manavdhaye/grant-risk-api:1.0
+            image: docker.io/manavdhaye/grant-risk-api:1.0
 
-          imagePullPolicy: Always
+            imagePullPolicy: Always
 
-          ports:
-            - containerPort: 9001
+            ports:
+              - containerPort: 9001
+                protocol: TCP
 
-          command:
-            - gunicorn
+            command:
+              - gunicorn
 
-          args:
-            - --bind
-            - 0.0.0.0:9001
-            - main:app
+            args:
+              - --bind
+              - 0.0.0.0:9001
+              - main:app
