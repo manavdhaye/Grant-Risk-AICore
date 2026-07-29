@@ -1,0 +1,33 @@
+{
+    "feature_cols": [
+        "GRANT_AGE_AT_POSTING_DAYS",
+        "SPONSOR_HIST_AVG_LAG",
+        "PROGRAM_HIST_AVG_LAG",
+        "IS_SYNTHETIC_DATA_ANOMALY",
+        "AMOUNT",
+        "GRANT_UTILIZATION_PCT",
+        "SPONSOR_TYPE_LOCAL",
+        "SPONSOR_TYPE_PRIVATE",
+        "GRANTTYPE_2",
+        "GRANTTYPE_3",
+        "GRANTTYPE_4"
+    ],
+    "overall_avg_lag": 450.59770344483275,
+    "delay_threshold_days": 710.0,
+    "train_ranges_min": {
+        "GRANT_AGE_AT_POSTING_DAYS": -1426.0,
+        "SPONSOR_HIST_AVG_LAG": 439.967735589219,
+        "PROGRAM_HIST_AVG_LAG": 419.45948717948716,
+        "IS_SYNTHETIC_DATA_ANOMALY": 0.0,
+        "AMOUNT": 1003.69,
+        "GRANT_UTILIZATION_PCT": 0.006948111725743269
+    },
+    "train_ranges_max": {
+        "GRANT_AGE_AT_POSTING_DAYS": 2921.0,
+        "SPONSOR_HIST_AVG_LAG": 459.02256978816075,
+        "PROGRAM_HIST_AVG_LAG": 481.02492522432703,
+        "IS_SYNTHETIC_DATA_ANOMALY": 1.0,
+        "AMOUNT": 499996.05,
+        "GRANT_UTILIZATION_PCT": 468.5600360667422
+    }
+}
