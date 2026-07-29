@@ -6,7 +6,7 @@ metadata:
   annotations:
     scenarios.ai.sap.com/name: "Grant Risk Classification"
     scenarios.ai.sap.com/description: "Grant Risk Prediction using XGBoost"
-    executables.ai.sap.com/name: "Grant Risk Server"
+    executables.ai.sap.com/name: "grant-risk-server"
     executables.ai.sap.com/description: "Online prediction service"
 
   labels:
