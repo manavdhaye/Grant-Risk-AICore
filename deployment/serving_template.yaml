@@ -12,7 +12,7 @@ metadata:
 
   labels:
     scenarios.ai.sap.com/id: "grant-risk"
-    ai.sap.com/version: "1.1"
+    ai.sap.com/version: "1.2"
 
 spec:
   template:
